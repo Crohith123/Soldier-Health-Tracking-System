@@ -1,43 +1,78 @@
 # Soldier Health & Position Tracking System
 
-## 📌 Overview
-Embedded system for real-time soldier health monitoring and GPS-based location tracking using GSM communication.
+An embedded IoT prototype for monitoring soldier health parameters and tracking location in near real time. The system combines physiological sensors, GPS positioning, an ATmega328-based controller, and GSM communication to send health and location information.
 
-## 🔧 Components Used
-- ATmega328 Microcontroller
-- GSM Module (SIM800/SIM808)
-- GPS Module
-- LM35 Temperature Sensor
-- Heartbeat Sensor
-- LCD Display (16x2)
-- MAX232 IC
-- Buzzer, LED, Resistors, Capacitors
+## Project Overview
 
-## ⚙️ Working
-1. Sensors collect temperature and heartbeat data  
-2. GPS module tracks location (latitude & longitude)  
-3. ATmega328 processes all inputs  
-4. GSM module sends SMS with health + location data  
+The project is designed as a field-monitoring concept where sensor readings are collected by a microcontroller, processed locally, and communicated remotely through GSM. GPS coordinates provide the soldier's location along with the monitored health information.
 
-## 📂 Project Structure
-- code/ → Arduino programs  
-- circuit/ → Circuit diagrams  
-- pcb/ → PCB design  
-- datasheets/ → Component datasheets  
-- report/ → Project documentation  
-- presentation/ → PPT  
-- bom/ → Bill of materials  
+## Key Features
 
-## 📷 Circuit Diagram
-![Circuit](circuit/circuit.jpeg)
+- 🌡️ Temperature monitoring using an LM35 sensor
+- ❤️ Heartbeat monitoring using a heartbeat sensor
+- 📍 GPS-based latitude and longitude tracking
+- 📡 GSM communication for remote SMS alerts
+- 🖥️ 16×2 LCD for local status display
+- 🔔 Buzzer and LED indicators for alerts
+- 🔌 Embedded hardware and circuit integration
 
-## 🖥 PCB Design
-![PCB](pcb/pcb.jpeg)
+## Hardware Components
 
-## 📍 Applications
-- Military tracking systems  
-- Emergency response systems  
-- IoT health monitoring  
+| Component | Purpose |
+|---|---|
+| ATmega328 | Main microcontroller |
+| SIM800/SIM808 | GSM communication |
+| GPS module | Location tracking |
+| LM35 | Temperature sensing |
+| Heartbeat sensor | Heart-rate sensing |
+| 16×2 LCD | Local display |
+| MAX232 | Serial communication interface |
+| Buzzer / LED | Status and alert indication |
 
-## 👨‍💻 Author
-Rohith
+## System Workflow
+
+```text
+Health Sensors + GPS
+        ↓
+     ATmega328
+        ↓
+Data Processing & Status Check
+        ↓
+   LCD / Alert Output
+        ↓
+   GSM SMS Communication
+        ↓
+Remote Health + Location Update
+```
+
+## Repository Contents
+
+- `CODE/` — Embedded source code and programs
+- `Datasheets/` — Component datasheets and reference material
+- `Presentation/` — Project presentation material
+- `Report/` — Project report and documentation
+- `circuit diagrams/` — Circuit and wiring diagrams
+- `LICENSE` — Project license
+
+> Folder names above reflect the current repository structure.
+
+## Applications
+
+- Soldier health and position monitoring
+- Emergency response and remote alert systems
+- Remote IoT-based health monitoring
+- Location-aware safety and rescue systems
+
+## Skills Demonstrated
+
+`Embedded C` · `Microcontrollers` · `IoT` · `GPS` · `GSM` · `Sensor Integration` · `Serial Communication` · `Electronics` · `Embedded Systems`
+
+## Project Documentation
+
+Supporting design, datasheet, presentation, and report files are organized in the repository folders for reference and review.
+
+## Author
+
+**Rohith**
+
+GitHub: [Crohith123](https://github.com/Crohith123)
